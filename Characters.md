@@ -5,7 +5,7 @@ I assumed that character attributes would be similar to the following:
 * **Health:** `100-1000 + 5-12 per turn`
 * **Defense:** `3-10`
 * **Attack:** `12-30 range:1-3`
-* **Speed:** `1.0-3.5`
+* **Speed:** `1.0-3.5` (the board size could be ~30x30)
 * **Mana:** `Starts with 10-50 at game start out of 70-120 total + 3-10 per turn`
 
 These exact values are arbitrary and are open for debate, but they should probably be around that scale.
