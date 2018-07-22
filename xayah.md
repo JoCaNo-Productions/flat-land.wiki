@@ -1,4 +1,4 @@
-* Health: 101 + 12
+* Health: 101 + 7
 * Defense: 3
 * Attack: 20 range:3
 * Speed: 3.2
