@@ -1,4 +1,4 @@
-* Health: 1000 + 5
+* Health: 1000 + 4
 * Defense: 10
 * Attack: 12 range:1
 * Speed: 1.9 (the board size could be ~30x30)
