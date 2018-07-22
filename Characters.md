@@ -21,3 +21,10 @@ These exact values are arbitrary and are open for debate, but they should probab
 # Characters not yet approved to be added
 
 1. [Stub](https://github.com/JoCaNo-Productions/flat-land/wiki/Stub) - A tank with a stubby personality. Very high attack, low range, medium defense, low speed, powerful abilities but slow mana regen.
+
+2.[Dark At Knight]()
+Health: 375 + 3 per turn
+Defense: 11
+Attack: 75 range:1
+Speed: 3.3
+Mana: starts with 0/50 + 4.5 per turn
