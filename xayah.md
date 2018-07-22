@@ -1,6 +1,6 @@
 * Health: 101 + 7
 * Defense: 3
-* Attack: 20 range:3
+* Attack: 20 range:4
 * Speed: 3.2
 * Mana: 10/70 + 6
 ## Ability's 
