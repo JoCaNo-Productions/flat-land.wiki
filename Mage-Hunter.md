@@ -1,13 +1,13 @@
 # Mage Hunter
-Health: 400 + 10 per turn
+* Health: 400 + 10 per turn
 
-Defense: 2
+* Defense: 2
 
-Attack: 30 range:1
+* Attack: 30 range:1
 
-Speed: 2.9
+* Speed: 2.9
 
-Mana: None
+* Mana: None
 
 ## Abilities
 Mana Burn: passive. 1/4 of all damage may be used against mana instead.
