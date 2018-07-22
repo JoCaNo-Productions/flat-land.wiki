@@ -6,7 +6,7 @@
 ## Ability's 
 Ramping down: Every Attack against a player places a stack of Ramping Down on them. Ramping Down Reduces Xayahs Attack by two. Stacks are Removed Every time Xayah attacks a new player. Passive
 
-Repulse: Every player Moves 1 Away From xayah. 10m
+Throw Cow patties: Every player Moves 1 Away From xayah. 10m
 
 Lasso: A other Player Moves 1 Towards Xayah. Medium Range. 12m
 
