@@ -27,3 +27,5 @@ These exact values are arbitrary and are open for debate, but they should probab
 3. [Mage Hunter](https://github.com/JoCaNo-Productions/flat-land/wiki/Mage-Hunter) A Hero that Punishes other Players for using there ability's great against against Heros With bad Base stats. a good amount of attack. good range. low defense. high Speed. most ability's are passive and mana management is nonexistent.
 
 4. [Xayah](https://github.com/JoCaNo-Productions/flat-land/wiki/xayah) A Marksman of the highest degree. Medium Attack. High Range. small Defense and Very low Health. High Speed. Very taxing on mana if proactive in fights. 
+
+5. [Gillan]() A tank to be watched for. Low Attack. Low Range. High defense and Health. modible speed. mana can be used very quickly, or slowly depends on play style.  
