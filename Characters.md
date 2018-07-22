@@ -22,9 +22,4 @@ These exact values are arbitrary and are open for debate, but they should probab
 
 1. [Stub](https://github.com/JoCaNo-Productions/flat-land/wiki/Stub) - A tank with a stubby personality. Very high attack, low range, medium defense, low speed, powerful abilities but slow mana regen.
 
-2.[Dark At Knight]()
-Health: 375 + 3 per turn
-Defense: 11
-Attack: 75 range:1
-Speed: 3.3
-Mana: starts with 0/50 + 4.5 per turn
+2.[Dark At Knight](https://github.com/JoCaNo-Productions/flat-land/wiki/Dark-At-Knight) A Assassin that flashes into combat. Extreme Damage. low range. medium defense. High Speed. ult uses max mana but other wise sustainable.
