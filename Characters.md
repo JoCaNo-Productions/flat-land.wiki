@@ -28,4 +28,4 @@ These exact values are arbitrary and are open for debate, but they should probab
 
 4. [Xayah](https://github.com/JoCaNo-Productions/flat-land/wiki/xayah) A Marksman of the highest degree. Medium Attack. High Range. small Defense and Very low Health. High Speed. Very taxing on mana if proactive in fights. 
 
-5. [Gillan]() A tank to be watched for. Low Attack. Low Range. High defense and Health. modible speed. mana can be used very quickly, or slowly depends on play style.  
+5. [Gillan](https://github.com/JoCaNo-Productions/flat-land/wiki/Gillan) A tank to be watched for. Low Attack. Low Range. High defense and Health. modible speed. mana can be used very quickly, or slowly depends on play style.  
