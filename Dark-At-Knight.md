@@ -1,7 +1,7 @@
 # dark at Knight
-* Health: 375 + 3 per turn
-* Defense: 11
-* Attack: 75 range:1
+* Health: 300 + 3 per turn
+* Defense: 0
+* Attack: 50 range:1
 * Speed: 3.3
 * Mana: starts with 0/50 + 4.5 per turn
 
