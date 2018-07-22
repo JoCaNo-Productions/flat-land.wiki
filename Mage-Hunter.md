@@ -3,7 +3,7 @@
 
 * Defense: 2
 
-* Attack: 30 range:1
+* Attack: 30 range:2
 
 * Speed: 2.9
 
