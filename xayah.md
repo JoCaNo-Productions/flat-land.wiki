@@ -4,7 +4,7 @@
 * Speed: 3.2
 * Mana: 10/70 + 6
 ## Ability's 
-Ramping down: Every Attack against a player places a stack of Ramping Down on them. Ramping Down Reduces Xayahs Attack by two. Stacks are Removed Every time Xayah attacks a new player. Passive
+Boredom: Every Attack against a player places a stack of Ramping Down on them. Ramping Down Reduces Xayahs Attack by two. Stacks are Removed Every time Xayah attacks a new player. Passive
 
 Throw Cow patties: Every player Moves 1 Away From xayah. 10m
 
