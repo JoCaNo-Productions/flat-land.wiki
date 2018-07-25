@@ -1,4 +1,4 @@
-# Character Attributes
+# Champion Attributes
 
 I assumed that character attributes would be similar to the following:
 
@@ -10,21 +10,23 @@ I assumed that character attributes would be similar to the following:
 
 These exact values are arbitrary and are open for debate, but they should probably be around that scale.
 
-Copy the text from [this template](https://github.com/JoCaNo-Productions/flat-land/wiki/CHAMPION-TEMPLATE) to add a champion to the list below.
+Copy the text from [this template](https://github.com/JoCaNo-Productions/flat-land/wiki/CHAMPION-TEMPLATE) to add a champion to the "Champions in development" list below.
 
-# Characters ordered by name
+# Champions ordered by name
 
 * 
 
-# Characters ordered by date created
+# Champions ordered by date created
 
 1. 
 
-# Characters not yet approved to be added
+# Champions in discussion
+
+* [Dark At Knight](https://github.com/JoCaNo-Productions/flat-land/wiki/Dark-At-Knight) An Assassin that flashes into combat. Extreme Damage. low range. No defense. High Speed. ult uses max mana but other wise sustainable.
+
+# Champions in development
 
 1. [Stub](https://github.com/JoCaNo-Productions/flat-land/wiki/Stub) - A tank with a stubby personality. Very high attack, low range, medium defense, low speed, powerful abilities but slow mana regen.
-
-2. [Dark At Knight](https://github.com/JoCaNo-Productions/flat-land/wiki/Dark-At-Knight) An Assassin that flashes into combat. Extreme Damage. low range. No defense. High Speed. ult uses max mana but other wise sustainable.
 
 3. [Mage Hunter](https://github.com/JoCaNo-Productions/flat-land/wiki/Mage-Hunter) A Hero that Punishes other Players for using there ability's great against against Heros With bad Base stats. a good amount of attack. good range. low defense. high Speed. most ability's are passive and mana management is nonexistent.
 
