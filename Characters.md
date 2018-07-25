@@ -10,6 +10,8 @@ I assumed that character attributes would be similar to the following:
 
 These exact values are arbitrary and are open for debate, but they should probably be around that scale.
 
+Copy the text from [this template](https://github.com/JoCaNo-Productions/flat-land/wiki/CHAMPION-TEMPLATE) to add a champion to the list below.
+
 # Characters ordered by name
 
 * 
