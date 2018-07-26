@@ -1,6 +1,6 @@
 # Shovel Face
 
-* **Health**: `400 + 8 per turn`
+* **Health**: `250 + 8 per turn`
 * **Defense**: `5
 * **Attack**: `20 range:1`
 * **Speed**: `2.0`
