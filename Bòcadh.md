@@ -1,12 +1,17 @@
-*Health: 800 + 10 per turn
-*Defense: 0
-*Attack: 12 range:1
-*Speed: 1.5
-*Mana: starts with 20/90 + 5 per turn
-***Abilities
-**Bounce - 0m** 20% of damage received is bounced back at the one who attacked the great blob. If the attack is under 20 damage, the return damage is doubled.
-*** - m**  Recharges in XX turns
-***Bounce - m**  Recharges in XX turns
-***Bounce - m**  Recharges in XX turns
-***Description
+# Bòcadh
+
+* **Health**: `800 + 10 per turn`
+* **Defense**: `0`
+* **Attack**: `12 range:1.5`
+* **Speed**: `1.5`
+* **Mana**: `starts with 20/90 + 5 per turn`
+
+
+### Abilities
+1. **Bouncy - 0m.** When an enemy attacks Bòcadh 20% of damage is bounced back at them. Bounced damage 
+2. **B - 0m.** DESC.
+3. **C - 0m.** DESC.
+4. **Ultimate: D - 0m.** DESC.
+
+### Description
 DESC.
