@@ -2,17 +2,16 @@
 
 * **Health**: `200 + 5 per turn`
 * **Defense**: `2`
-* **Attack**: `30 range:1.5`
-* **Speed**: `3.5`
+* **Attack**: `25 range:1.5`
+* **Speed**: `2.5`
 * **Mana**: `starts with 10/70 + 5 per turn`
-* **Life steal**: `20%`
+* **Life steal**: `10%`
 
 
 ### Abilities
-1. **A - 0m.** DESC. Regens in XX turns
-2. **B - 0m.** DESC.
-3. **C - 0m.** DESC.
-4. **Ultimate: D - 0m.** DESC.
+1. **Flight - 20m.** Gryffon flies, gaining 1.5 speed while losing 2 defense. Lasts 3 turns. Recharges in 4 turns.
+2. **Cursed Blade - 30m.** Gryffon gains 5 attack and 10% life steal. Lasts 2 turns. Recharges in 3 turns.
+3. **West Wind - 10m.** Gryffon summons the West Wind to knock an enemy within 3 spaces into the air for one turn. Recharges in 6 turns. 
+4. **Reluctant Passenger - 35m.** Gryffon selects an enemy up to 6 spaces away and plucks them from the ground and deposits them anywhere on the map. He may then remain, or spend 10m to return to his original position.
 
 ### Description
-DESC.
