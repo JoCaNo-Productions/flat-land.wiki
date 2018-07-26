@@ -15,3 +15,4 @@
 4. **Reluctant Passenger - 35m.** Gryffon selects an enemy up to 6 spaces away and plucks them from the ground and deposits them anywhere on the map. He may then remain, or spend 10m to return to his original position.
 
 ### Description
+A winged-one of the sons of Malidictus, Gryffon roams the mountains of Domum, hunting the masakh that killed his brothers with their cruel arrows. He wields the cursed blade, Arrivendyr, and he will use it to slay all that oppose him, draining their life from them.
