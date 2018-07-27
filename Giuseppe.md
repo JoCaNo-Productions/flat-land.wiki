@@ -1,6 +1,6 @@
 # Giuseppe
 
-* **Health**: `500 + 6`
+* **Health**: `565 + 6`
 * **Defense**: `10`
 * **Mana**: `0/12 + 1`
 
