@@ -7,7 +7,7 @@
 
 
 ### Abilities
-1. **Lungo Shot - 20 Health** every one range past 2.5 the following is the chance of hitting 1/2, 1/3, 1/4, 1/5, ect. 15 True Damage.
+1. **Lungo Shot - 20 Health** every one range past 2.5 the following is the chance of hitting 2/2, 2/3, 2/4, 2/5, ect. 15 True Damage.
 2. **tira forte - 20 Health** every time Angelo uses tira forte before he attacks he may add 15 damage to his attack.  
 3. **riposo - 0 health** all damage done to Angelo including from abilities is kept in a stat called Grey health. Angelo may channel for one turn and then receive all grey health as health. ten turn cool down. 
 4. **Ultimate: non è possibile - 200 health.** for the next turn Lungo has inf range. 
