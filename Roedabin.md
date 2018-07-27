@@ -2,7 +2,7 @@
 * Defense: 2
 * Attack: 15 range:3
 * Speed: 1.5
-* Mana: 50/120 + 10 
+* Mana: 50/150 + 15
 
 ## Ability's 
 
