@@ -12,4 +12,4 @@
 4. **Ultimate: barrare due volte m2** use a second attack this turn. 
 
 ### Description
-Giuseppe and his twin Angelo are some of the greatest fighters in the world. Giuseppe is the greatest fencer in the world; moving and swiping, engaging and disengaging. he shares the same problems as his twin needing to disengage (Cavazione) to gain some back some concentration.
+Giuseppe and his twin Angelo are some of the greatest fighters in the world. Giuseppe is the greatest fencer in the world; moving and swiping, engaging and disengaging. he shares the same problems as his twin needing to disengage (Cavazione) to gain some back some concentration (mana).
