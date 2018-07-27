@@ -13,4 +13,4 @@
 4. **Ultimate: non è possibile - 200 health.** for the next turn Lungo has inf range. 
 
 ### Description
-This Italian is the greatest bowman in the world able to to make shots other bowmen only dream of. his exploits how ever take a tremendous tole on his mental fortitude and every once in a while he may stop and recollect himself.
+Angelo and his twin Giuseppe are some of the greatest fighters in the world. This Italian is the greatest bowman in the world able to to make shots other bowmen only dream of. his exploits how ever take a tremendous tole on his mental fortitude and every once in a while he may stop and recollect himself.
