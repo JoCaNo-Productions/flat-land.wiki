@@ -1,6 +1,6 @@
 # Gryffon
 
-* **Health**: `200 + 5 per turn`
+* **Health**: `300 + 5 per turn`
 * **Defense**: `2`
 * **Attack**: `25 range:1.5`
 * **Speed**: `2.5`
