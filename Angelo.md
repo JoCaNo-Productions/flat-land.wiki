@@ -1,6 +1,6 @@
 # Angelo
 
-* **Health**: `665 + 10`
+* **Health**: `565 + 10`
 * **Defense**: `5`
 * **Attack**: `20 range:2.5`
 * **Speed**: `2.7`
