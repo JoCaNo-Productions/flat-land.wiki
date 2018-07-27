@@ -8,8 +8,8 @@
 ### Abilities
 1. **Passata m1** move two. 3x1 area in front of were you move are damaged.
 2. **Botta Lunga m2** move one. and damage the 5x2 area on your left
-3. **Cavazione m-1** move two. In the opposite direction that you moved damage a 1x3
+3. **Cavazione m-1** move 2. In the opposite direction that you moved damage a 1x3
 4. **Ultimate: barrare due volte m2** use a second attack this turn. 
 
 ### Description
-Giuseppe 
+Giuseppe and his twin Angelo are some of the greatest fighters in the world. Giuseppe is the greatest fencer in the world; moving and swiping, engaging and disengaging. he shares the same problems as his twin needing to disengage (Cavazione) to gain some back some concentration.
