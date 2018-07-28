@@ -1,7 +1,7 @@
 # Giuseppe
 
 * **Health**: `565 + 6`
-* **Mana**: `0/12 + 1`
+* **Mana**: `0/12
 
 notes: when game starts chose if Giuseppe is right or left handed for Botta Lunga.
 if Giuseppe try's to move and runs into a player or impassible terrain he loses 3 mana.
@@ -9,7 +9,7 @@ if Giuseppe try's to move and runs into a player or impassible terrain he loses 
 ### Abilities
 1. **Passata - m1.5.** move three. 3x1 area in front of were you move are damaged.
 2. **Botta Lunga - m2.** move one. and damage the 5x2 area on your left/Right (not both).
-3. **Cavazione - m-1.** move 2. In the opposite direction that you moved damage a 1x3
+3. **Cavazione - m-2.** move 2. In the opposite direction that you moved damage a 1x3
 4. **Ultimate: Guardia - m2.** use a second ability but instead of attacking any one in the attack box you may use 15 defense towards any player in your attack box.   
 
 ### Description
