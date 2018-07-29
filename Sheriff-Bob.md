@@ -3,7 +3,7 @@
 * **Health**: `427.5 + 6`
 * **Defense**: `2.75`
 * **Attack**: `range:2.75`
-* **Speed**: `2.75`
+* **Speed**: `2`
 * **Mana**: `2.75/27.5 + 2.75 per turn`
 
 
