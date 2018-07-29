@@ -6,5 +6,6 @@
 * 300-Boots-+0.5 speed
 * 400-Sword-+5 attack, +1 armor penetration
 * 500-Shield-+5 Defense, +30 max health
-* 600-Bow-+5 attack, +3 range
+* 600-Bow-+5 attack, +1 range
 * 600-Hat-+10 max mana, +2 mana regen
+* 650-Timeweaver-10% CDR
