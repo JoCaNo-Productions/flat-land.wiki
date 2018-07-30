@@ -5,7 +5,7 @@
 * Mana: 12/120 + 4
 
 ## Ability's 
-Charge: Gain a Bonus .5 Movement Speed. 5m
+Charge: Gain a Bonus .5 decaying Movement Speed. 5m
 
 Drop Shield: Leaves a "Shield" Terrain Were Gillan Was standing. Gillan Can not Use Shield of Strength until retrieving his shield. gain a bonus 1.2 movement speed but **loses all Defense**. 0m
 
