@@ -20,18 +20,32 @@ Copy the text from [this template](https://github.com/JoCaNo-Productions/flat-la
 
 1. 
 
-# Champions in discussion
+# Champions in development and discussion
 
 * [Dark At Knight](https://github.com/JoCaNo-Productions/flat-land/wiki/Dark-At-Knight) An Assassin that flashes into combat. Extreme Damage. low range. No defense. High Speed. ult uses max mana but other wise sustainable.
 
-# Champions in development
+* [Stubby](https://github.com/JoCaNo-Productions/flat-land/wiki/Stubby) - A tank with a stubby personality. Very high attack, low range, medium defense, low speed, powerful abilities but slow mana regen.
 
-1. [Stub](https://github.com/JoCaNo-Productions/flat-land/wiki/Stub) - A tank with a stubby personality. Very high attack, low range, medium defense, low speed, powerful abilities but slow mana regen.
+* [Xayah](https://github.com/JoCaNo-Productions/flat-land/wiki/xayah) A Marksman of the highest degree. Medium Attack. High Range. small Defense and Very low Health. High Speed. Very taxing on mana if proactive in fights.
 
-3. [Mage Hunter](https://github.com/JoCaNo-Productions/flat-land/wiki/Mage-Hunter) A Hero that Punishes other Players for using there ability's great against against Heros With bad Base stats. a good amount of attack. good range. low defense. high Speed. most ability's are passive and mana management is nonexistent.
+* [Gillan](https://github.com/JoCaNo-Productions/flat-land/wiki/Gillan) A tank to be watched for. Low Attack. Low Range. High defense and Health. modible speed. mana can be used very quickly, or slowly depends on play style.
 
-4. [Xayah](https://github.com/JoCaNo-Productions/flat-land/wiki/xayah) A Marksman of the highest degree. Medium Attack. High Range. small Defense and Very low Health. High Speed. Very taxing on mana if proactive in fights. 
+# Champion ideas
 
-5. [Gillan](https://github.com/JoCaNo-Productions/flat-land/wiki/Gillan) A tank to be watched for. Low Attack. Low Range. High defense and Health. modible speed. mana can be used very quickly, or slowly depends on play style.
+1. [Mage Hunter](https://github.com/JoCaNo-Productions/flat-land/wiki/Mage-Hunter) A Hero that Punishes other Players for using there ability's great against against Heros With bad Base stats. a good amount of attack. good range. low defense. high Speed. most ability's are passive and mana management is nonexistent.
 
-6. [Mrs. Strawwoman](https://github.com/JoCaNo-Productions/flat-land/wiki/Mrs.-Strawwoman) This pompous scarecrow likes throwing her straw around. Medium Attack, Range, and Health. Suffers a bit with Defense and Mana Regen, but her abilities are decent.
+2. [Mrs. Strawwoman](https://github.com/JoCaNo-Productions/flat-land/wiki/Mrs.-Strawwoman) This pompous scarecrow likes throwing her straw around. Medium Attack, Range, and Health. Suffers a bit with Defense and Mana Regen, but her abilities are decent.
+
+3. [Angelo](https://github.com/JoCaNo-Productions/flat-land/wiki/Angelo)
+
+4. [Bòcadh](https://github.com/JoCaNo-Productions/flat-land/wiki/B%C3%B2cadh)
+
+5. [Giuseppe](https://github.com/JoCaNo-Productions/flat-land/wiki/Giuseppe)
+
+6. [Gryffon](https://github.com/JoCaNo-Productions/flat-land/wiki/Gryffon)
+
+7. [Roedabin](https://github.com/JoCaNo-Productions/flat-land/wiki/Roedabin)
+
+8. [Sheriff Bob](https://github.com/JoCaNo-Productions/flat-land/wiki/Sheriff-Bob)
+
+9. [Shovel Face](https://github.com/JoCaNo-Productions/flat-land/wiki/Shovel-Face)
