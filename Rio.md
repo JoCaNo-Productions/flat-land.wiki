@@ -21,4 +21,4 @@ and also Rio has a chance to double hit in a turn chance is based off of XP
 chance of any attacks missing him completely based off of XP, and also his pickpocket becomes a splash area ability.
 
 ### Description
-Gambler, thief, stylish millionaire; nobody is able to out wit this grandiose smuggler. 
+Gambler, thief, stylish millionaire; nobody is able to out wit Rio the grandiose smuggler. 
