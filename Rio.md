@@ -18,7 +18,7 @@ and also Rio has a chance to double hit in a turn chance is based off of XP
 3. **Golden Shot - 30Gold** Shoot a golden bullet which goes much Farther. Damage and range based off of XP. No regen.
 4. **Ultimate: Fistfight - 50m.** Rio Shouts Fist fight and dashes towards the closes enemy, all champs within in 10
  of the Fistfight may only use normal attacks with a range of less than 1. Rio's dash is 2 long, he gains a
-chance of any attacks missing him completely based off of XP, and also his pickpocket becomes a splash damage attack.
+chance of any attacks missing him completely based off of XP, and also his pickpocket becomes a splash area ability.
 
 ### Description
 Gambler, thief, stylish millionaire; nobody is able to out wit this stylish smuggler. 
