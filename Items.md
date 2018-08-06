@@ -3,6 +3,7 @@
 * 50-Health Potion-+10 health regen-10 turns
 * 100-Mana Potion-+10 mana regen-8 turns
 * 150-Shield Potion-+10 defense-5 turns
+* 200-Flash-teleport 3 spaces
 * 300-Boots-+0.5 speed
 * 400-Sword-+5 attack, +1 armor penetration
 * 500-Shield-+5 Defense, +30 max health
