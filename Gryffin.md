@@ -1,4 +1,4 @@
-# Gryffon
+# Gryffin
 
 * **Health**: `300 + 5 per turn`
 * **Defense**: `2`
