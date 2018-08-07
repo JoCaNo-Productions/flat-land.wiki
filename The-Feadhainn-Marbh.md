@@ -10,8 +10,7 @@
 ### Abilities
 1. **Rush - 20m.** Feadhainn Marbh gains 1.5 speed and 2 attack per zombie, and they ignore all slow from terrain and enemy champions. Lasts 3 turns. Recharges in 5 turns.
 2. ** - m.**
-3. **C - 0m.**
-4. **Ultimate: Gravedigger - 40m.** For every zombie, Feadhainn Marbh places a gravestone up to the max number of zombies, which starts at 5 and increases up by 1 every time Gravedigger is activated or when Feadhainn Marbh kills an enemy champion. The gravestones have 40 health and last 2 turns. At the end of the two turns, every gravestone creates a new zombie.
-
+3. **Gravedigger - 12m.**place a gravestone next to a Feadhainn Marbh, as long as you have not reached the cap yet. The gravestone has 40 health and last 2 turns. At the end of the two turns, the gravestone creates a new zombie.
+4. **Ultimate:  - .** 
 ### Description
 DESC.
