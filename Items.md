@@ -1,5 +1,5 @@
 * Price-Name-Effect-Duration(optional)
- 
+*
 * 50-Health Potion-+10 health regen-10 turns
 * 100-Mana Potion-+10 mana regen-8 turns
 * 150-Shield Potion-+10 defense-5 turns
