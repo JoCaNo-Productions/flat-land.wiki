@@ -2,8 +2,8 @@
 
 * **Health**: `467 + 6 per turn`
 * **Defense**: `6`
-* **Attack**: `15 range:2.76`
-* **Speed**: `2`
+* **Attack**: `15 range:1.75`
+* **Speed**: `3.5`
 * **Mana**: `40/120 + 4`
 
 Note: all damage is based on attack including any mods. All Abilities and auto attacks place a charged ground where the attacked champ is.
