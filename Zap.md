@@ -9,7 +9,7 @@
 Note: all damage is based on attack including any mods. All Abilities and auto attacks place a charged ground where the attacked champ is.
 
 ### Abilities
-1. **Zip Zap - 8m.** Choose a location within 5. start channeling. for every turn, you channel spend 8 more mana and double the damage given. After 5 turns, 50 health is taken every turn and the ult is activated except for the storm clouds 
+1. **Zip Zap - 8m.** Choose a location within 5. start channeling. for every turn, you channel spend 8 more mana and double the damage given when released you teleport to the location and deal the damage. After 5 turns, 50 health is taken every turn and the ult is activated except for the storm clouds 
 2. **Storm Clouds - 4m.** from one of the four corners a cloud bank 4*1 starts moving across the screen every turn any players caught in it are stunned for a turn.
 3. **Static Charge - passive** If a champion move in between you and charged ground they receive damage.
 4. **Ultimate: Grand storm - 40m.** Every champion is damaged by lightning, and storm clouds come from the four corners of the map and move towards zaps current location.
