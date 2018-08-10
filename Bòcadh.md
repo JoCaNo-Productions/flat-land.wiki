@@ -9,7 +9,7 @@
 
 ### Abilities
 1. **Bouncy - passive.** When an enemy attacks Bòcadh 20% of damage is bounced back at them, ignoring defense. Bounced damage is doubled if the enemy attacks Bòcadh with an ability.
-2. **Slime - 30m.** Every turn Bòcadh excretes slime that adds to his strength. 2 health, 0.1 health regen, 0.2 defense, 0.1 attack, 0.1 range, 0.1 speed, 1 mana, 0.2 mana regen, and 1% extra bounce back. He cannot use any of these buffs until he uses this ability. They will last for 4 turns. Recharge of 10 turns. No stacks are gained until the recharge is over.
+2. **Slime - 30m.** Every turn Bòcadh excretes slime that adds to his strength up to 100 stacks. When Slime is activated, he will gain 2 health, 0.05 health regen, 0.1 defense, 0.15 attack, 0.015 range, 0.02 speed, 0.5 mana, 0.05 mana regen, and 0.3% extra bounce back for every stack of slime. The effects will last for 4 turns. Recharge of 10 turns. No slime stacks are gained until the recharge is over.
 3. **Resilience - passive.** When Bòcadh reaches 100 health or below he loses the effect of bouncy and gains 15 defense. 
 4. **Ultimate: Organic Chains - 65m.** Bòcadh selects any two champions within 6 range, including himself, and they are bound together, and cannot move more than 2 away from each other. If an enemy is bound to Bòcadh, they lose 5 defense, 5 attack, and take 20 damage. Last 4 turns. Recharge of 12 turns. 
 
