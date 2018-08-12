@@ -50,4 +50,4 @@ Copy the text from [this template](https://github.com/JoCaNo-Productions/flat-la
 
 9. [Shovel Face](https://github.com/JoCaNo-Productions/flat-land/wiki/Shovel-Face)
 
-10. [Sear]()A Fire Mage that Can predict the future and uses that to land his skill shot.
+10. [Sear](https://github.com/JoCaNo-Productions/flat-land/wiki/Sear) A Fire Mage that Can predict the future and uses that to land his skill shot.
