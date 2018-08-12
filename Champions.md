@@ -36,18 +36,18 @@ Copy the text from [this template](https://github.com/JoCaNo-Productions/flat-la
 
 2. [Mrs. Strawwoman](https://github.com/JoCaNo-Productions/flat-land/wiki/Mrs.-Strawwoman) This pompous scarecrow likes throwing her straw around. Medium Attack, Range, and Health. Suffers a bit with Defense and Mana Regen, but her abilities are decent.
 
-3. [Angelo](https://github.com/JoCaNo-Productions/flat-land/wiki/Angelo)
+3. [Angelo](https://github.com/JoCaNo-Productions/flat-land/wiki/Angelo) Angelo and his twin Giuseppe are some of the greatest fighters in the world. This Italian is the greatest bowman in the world able to to make shots other bowmen only dream of. his exploits how ever take a tremendous tole on his mental fortitude and every once in a while he may stop and recollect himself.
 
-4. [Bòcadh](https://github.com/JoCaNo-Productions/flat-land/wiki/B%C3%B2cadh)
+4. [Bòcadh](https://github.com/JoCaNo-Productions/flat-land/wiki/B%C3%B2cadh) A massive monster of unknown origins, Bòcadh is rarely seen, or at least, those who see him are rarely seen. He is slow but indomitable turning the strength of those who would dare to fight it against themselves. Most sightings, with living sighters, are found in the bogs of the Tuath, but there are wild accounts of a beast of slime ranging across the Five Realms.
 
-5. [Giuseppe](https://github.com/JoCaNo-Productions/flat-land/wiki/Giuseppe)
+5. [Giuseppe](https://github.com/JoCaNo-Productions/flat-land/wiki/Giuseppe) Giuseppe and his twin Angelo are some of the greatest fighters in the world. Giuseppe is the greatest fencer in the world; moving and swiping, engaging and disengaging. he shares the same problems as his twin needing to disengage (Cavazione) to gain some back some concentration (mana).
 
-6. [Gryffon](https://github.com/JoCaNo-Productions/flat-land/wiki/Gryffon)
+6. [Gryffon](https://github.com/JoCaNo-Productions/flat-land/wiki/Gryffin) A winged-one of the sons of Malidictus, Gryffon roams the mountains of Domum, hunting the masakh that killed his brothers with their cruel arrows. He wields the cursed blade, Arrivendyr, and he will use it to slay all that oppose him, draining their life from them.
 
-7. [Roedabin](https://github.com/JoCaNo-Productions/flat-land/wiki/Roedabin)
+7. [Roedabin](https://github.com/JoCaNo-Productions/flat-land/wiki/Roedabin) Roedabin is a dark and mysterious wizard who emerged from the dark forest of madness centuries ago. Many myths follow him, but he most well known for having little patience for the mortal peoples and having enormous eyebrows hanging longer than his beard. He has great pride in them and will destroy any being that dares to mock them.
 
-8. [Sheriff Bob](https://github.com/JoCaNo-Productions/flat-land/wiki/Sheriff-Bob)
+8. [Sheriff Bob](https://github.com/JoCaNo-Productions/flat-land/wiki/Sheriff-Bob) Sheriff Bob is in town to round up the guilty. Executing Justice where there was once Lawlessness, with his trusty double barrel shotgun.
 
-9. [Shovel Face](https://github.com/JoCaNo-Productions/flat-land/wiki/Shovel-Face)
+9. [Shovel Face](https://github.com/JoCaNo-Productions/flat-land/wiki/Shovel-Face) A man of small stature, Shovel Face is a strange sight, wearing a pair of overalls and triangular straw hat. He seems to have an endless supply of shovels to cast at unwary "shiny men," as he calls all who are not covered in dirt.
 
 10. [Sear](https://github.com/JoCaNo-Productions/flat-land/wiki/Sear) A Fire Mage that Can predict the future and uses that to land his skill shot.
