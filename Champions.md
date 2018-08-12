@@ -51,3 +51,9 @@ Copy the text from [this template](https://github.com/JoCaNo-Productions/flat-la
 9. [Shovel Face](https://github.com/JoCaNo-Productions/flat-land/wiki/Shovel-Face) A man of small stature, Shovel Face is a strange sight, wearing a pair of overalls and triangular straw hat. He seems to have an endless supply of shovels to cast at unwary "shiny men," as he calls all who are not covered in dirt.
 
 10. [Sear](https://github.com/JoCaNo-Productions/flat-land/wiki/Sear) A Fire Mage that Can predict the future and uses that to land his skill shot.
+
+11. [Rio](https://github.com/JoCaNo-Productions/flat-land/wiki/Rio) Gambler, thief, stylish millionaire; nobody is able to outwit Rio the grandiose smuggler.
+
+12. [Zap](https://github.com/JoCaNo-Productions/flat-land/wiki/Zap) Zap was the name of the lord of lightning ages ago. many people have miss pronounced his name and over the ages, it has morphed into Zeus. Zap, infuriated at the insulting name change, has descended from the clouds to battle the puny mortals.
+
+13. [The Feadhainn Marbh](https://github.com/JoCaNo-Productions/flat-land/wiki/The-Feadhainn-Marbh) A terrifying hoard of dead souls, the Feadhainn Marbh will assault any living thing and add it to their ranks. They roam the North wearing kilts and waving clubs at all they see.
