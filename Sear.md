@@ -1,4 +1,4 @@
-# CHAMP_NAME
+# Sear
 
 * **Health**: `100-1000 + 5-12 per turn`
 * **Defense**: `0-10`
@@ -8,10 +8,10 @@
 
 
 ### Abilities
-1. **A - 0m.** DESC. Regens in XX turns
-2. **B - 0m.** DESC.
-3. **C - 0m.** DESC.
-4. **Ultimate: D - 0m.** DESC.
+1. **Foresight - 0m.** DESC. Regens in XX turns
+2. **fire blast - 0m.** DESC.
+3. **volcano your face - 0m.** DESC.
+4. **Ultimate: Stasis - 0m.** DESC.
 
 ### Description
 DESC.
