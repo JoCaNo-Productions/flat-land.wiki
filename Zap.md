@@ -6,7 +6,7 @@
 * **Speed**: `3.5`
 * **Mana**: `40/120 + 4`
 
-Note: all damage is based on attack including any mods. All Abilities and auto attacks place a charged ground where the attacked champ is.
+Note: all damage is based on attack including any mods. All Abilities and auto attacks place a charged ground where the attacked champ is. 20% all damage is burn.
 
 ### Abilities
 1. **Zip Zap - 8m.** Choose a location within 5. start channeling. for every turn, you channel spend 8 more mana and double the damage given. when released you teleport to the location and deal the damage. After 5 turns, 50 health is taken every turn and the ult is activated except for the storm clouds 
