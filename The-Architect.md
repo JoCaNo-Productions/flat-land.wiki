@@ -14,4 +14,4 @@
 4. **Ultimate: Construct Tower - 50 bricks.** 2x2 with 300 health and 10 armor, lasts 5 turns. While inside a tower, the architect cannot take damage, and he may use 10 bricks to through a brick, dealing 25 burn damage at a range of 5. Thrown bricks can go over walls and doors. Recharge of 8 turns.
 
 ### Description
-A tall man, fond of his work and impatient with all unskilled workers, the Architect is known through
+A tall man, fond of his work and impatient with all unskilled workers, the Architect is known throughout all the five realms as a craftsman of stone and master of square-shaped things. He also likes to throw bricks.
