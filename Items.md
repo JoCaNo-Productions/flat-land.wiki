@@ -8,10 +8,17 @@
 * 500-Shield-+5 Defense, +30 max health
 * 600-Bow-+5 attack, +1 range
 * 600-Hat-+20 max mana, +2 mana regen
+* 650-The Shoosher-silence an enemy for 2 turns (cooldown 6 turns)
 * 650-Timeweaver-20% CDR
 * 700-EluVaras-+10% Lifesteal
+* 725-Macey-+4 attack, +25% stun chance
 * 750-Lucky Ring-+25% chance of enemy auto attack missing, +15% chance of auto attacks doing triple damage
 * 800-Light-Footed Boots-+1 movement speed, -25% speed reduction from terrain
 * 800-Dual Daggers-+3 attack, +3 armor penetration, +30% chance hitting auto attacks twice
+* 900-Alchemy Kit-+20 Gold per turn
+* 950-Knall's Amulet- +25 max health, +4 health regen, +5% lifesteal
 * 1000-Black Sheild-+8 defense, +50 max health, +20% chance of blocking an attack entirely
-* 1500-Handy Hammer of Everything Doingness-+5 attack, +5 defense, +10 max mana, +1 mana regen, +2 armor penetration, +1 range, +0.5 speed
+* 1000-Massive Pointy Thing-+15 attack
+* 1100-Ugly Stick-+2 attack, +0.5 range, cause all enemies to flee for two turns (cooldown 7 turns)
+* 1200-Magic Bow-+1.5 range for abilities, +30 max mana, +3 mana regen
+* 10000-You're Rich-you're no longer rich
