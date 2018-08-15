@@ -12,7 +12,7 @@
 * 650-Timeweaver-20% CDR
 * 700-EluVaras-+10% Lifesteal
 * 725-Macey-+4 attack, +25% stun chance
-* 750-Lucky Ring-+25% chance of enemy auto attack missing, +15% chance of auto attacks doing triple damage
+* 750-Lucky Ring-+25% evasion, +15% critical strike
 * 800-Light-Footed Boots-+1 movement speed, -25% speed reduction from terrain
 * 800-Dual Daggers-+3 attack, +3 armor penetration, +30% chance hitting auto attacks twice
 * 900-Alchemy Kit-+20 Gold per turn
