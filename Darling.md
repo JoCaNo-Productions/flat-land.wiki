@@ -14,4 +14,4 @@
 4. **Ultimate: You Don't Understand! - 15m.** Emotionally overwhelmed, Darling cries a pool of tears that everyone one in range suffers from _heart ache_ and gets _fatigued_ by the drama. Cooldown: `3 turns`
 
 ### Description
-This teenage llama likes smoothies and texting her friends on her new Lphone, which she has a hard time keeping track of. Though normally easy-going, Darling can become quite the drama queen and has a good aim with her high-velocity spit projectile.
+This teenage llama likes smoothies and texting her friends on her new LPhone, which she has a hard time keeping track of. Though normally easy-going, Darling can become quite the drama queen and has a good aim with her high-velocity spit projectile.
