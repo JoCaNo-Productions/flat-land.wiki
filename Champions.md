@@ -59,3 +59,5 @@ Copy the text from [this template](https://github.com/JoCaNo-Productions/flat-la
 13. [The Feadhainn Marbh](https://github.com/JoCaNo-Productions/flat-land/wiki/The-Feadhainn-Marbh) A terrifying hoard of dead souls, the Feadhainn Marbh will assault any living thing and add it to their ranks. They roam the North wearing kilts and waving clubs at all they see.
 
 14. [Balough'yah](https://github.com/JoCaNo-Productions/flat-land/wiki/Balough'yah) A female centaur that can outrun anyone including herself. this description needs to change change FYI.
+
+15. [Darling](https://github.com/JoCaNo-Productions/flat-land/wiki/Darling) This teenage llama likes smoothies and texting her friends on her new LPhone, which she has a hard time keeping track of. Though normally easy-going, Darling can become quite the drama queen and has a good aim with her high-velocity spit projectile.
