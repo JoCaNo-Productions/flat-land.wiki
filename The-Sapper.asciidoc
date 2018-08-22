@@ -1,0 +1,17 @@
+# SappEr
+
+* **Health**: `400 + 0`
+* **Defense**: `6`
+* **Attack**: `15 range:1`
+* **Speed**: `1.5`
+* **Mana**: `starts with 20/80 + 0`
+
+
+### Abilities
+1. **Plant Sapling - 20m+20health.** The Sapper takes part of his own life force into a sapling, which grows and can be harvested in 4 turns, giving +35 mana and +40 health. A maximum of 5 saplings can be present at a time. Recharges in 3 turns.
+2. **Throw Sapling - 20m.** Pick up a sapling within 2 and throw it at an enemy up to 6 away. All of the enemies health regen and mana regen are transferred over to The Sapper for 4 turns, and during that duration, the Sapper also steals 20% of their movement speed and 5 health per turn. Recharges in 5 turns. 
+3. **Shape Shifter -20m.** the Sapper changes his form to match that of a feature or sapling within 3 and cannot be seen by enemies unless they are within 4/(number of features within 4) of The Sappers position. While camouflaged, he will gain 5 attack per turn with up to 3 stacks. Recharges in 7 turns.
+4. **Ultimate: Sapping Beam - 0m.** The Sapper shoots a beam at an enemy within 4. All that enemy's health regen and mana regen are given to the Sapper along with 35% of their movement speed. In addition, the Sapper takes 1 of their armor, 1 of their attack, 20 of their health, and 5 of their mana. They beam affects the enemy as they stay within 5 of The Sapper. The attack and armor return to normal after the ability is over. Recharges in 8 turns.
+
+### Description
+The Sapper is an ancient creature capable of changing his form to whatever suits his situation and of Sapping the strength out of his enemies.
