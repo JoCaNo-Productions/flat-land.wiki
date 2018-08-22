@@ -2,7 +2,7 @@
 
 * **Health**: `400 + 0`
 * **Defense**: `6`
-* **Attack**: `15 range:1`
+* **Attack**: `15 range:2`
 * **Speed**: `1.5`
 * **Mana**: `starts with 20/80 + 0`
 
