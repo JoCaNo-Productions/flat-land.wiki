@@ -1,4 +1,4 @@
-# SappEr
+# Sapper
 
 * **Health**: `400 + 0`
 * **Defense**: `6`
