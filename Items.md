@@ -17,3 +17,5 @@
 * 250-Black Shield-+13 armor
 * 250-Dual Daggers-+10 penetration, +25% chance double strike
 * 250-Recurve Bow-+3 range
+* 250-Long Sword-+7 attack, +0.75 range
+* 400-Massive Pointy Thing-+19 attack
