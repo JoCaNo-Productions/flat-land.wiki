@@ -8,7 +8,7 @@ Nonconsumable items are all built by combining the basic items in different comb
 * 100-Bow-+1 range
 * 100-Life Orb-+20 health
 * 100-Mana Cube-+10 mana
-* 100-Ring-+2 health regen
+* 100-Healer's Ring-+2 health regen
 * 100-Magic Stick-+1 mana regen
 * 100-SoulThief-+5% lifesteal
 * 100-Chance Cube-No effect (must be bought for chance items)
