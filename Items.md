@@ -14,11 +14,12 @@
 * 725-Macey-+4 attack, +25% stun chance
 * 750-Lucky Ring-+25% evasion, +15% critical strike
 * 800-Light-Footed Boots-+1 movement speed, -25% speed reduction from terrain
-* 800-Dual Daggers-+3 attack, +3 armor penetration, +30% chance hitting auto attacks twice
+* 800-Dual Daggers-+3 attack, +3 armor penetration, +30% chance for double hit
 * 900-Alchemy Kit-+20 Gold per turn
-* 950-Knall's Amulet- +25 max health, +4 health regen, +5% lifesteal
+* 950-Knall's Amulet-+25 max health, +4 health regen, +5% lifesteale
 * 1000-Black Sheild-+8 defense, +50 max health, +20% chance of blocking an attack entirely
 * 1000-Massive Pointy Thing-+15 attack
 * 1100-Ugly Stick-+2 attack, +0.5 range, cause all enemies to flee for two turns (cooldown 7 turns)
-* 1200-Magic Bow-+1.5 range for abilities, +30 max mana, +3 mana regen
+* 1200-Magic Bow-+1.5 range, +8 damage +30 max mana, +3 mana regen
+* 1300-Meh-+1 attack, +1 defense, +1 speed, +1 range, +1 health regen, +1 mana regen
 * 10000-You're Rich-you're no longer rich
