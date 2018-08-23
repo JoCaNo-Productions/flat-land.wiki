@@ -11,7 +11,6 @@ Nonconsumable items are all built by combining the basic items in different comb
 * 100-Healer's Ring-+2 health regen
 * 100-Magic Stick-+1 mana regen
 * 100-SoulThief-+5% lifesteal
-* 100-Chance Cube-No effect (must be bought for chance items)
 * **Potions can also be used for some combos**
 * **There will be some exceptions**
 * **Each combination costs 50 gold and will add some to the stats for both items**
