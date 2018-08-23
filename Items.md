@@ -10,7 +10,7 @@
 * 600-Hat-+20 max mana, +2 mana regen
 * 650-The Shoosher-silence an enemy for 2 turns (cooldown 6 turns)
 * 650-Timeweaver-20% CDR
-* 700-EluVaras-+10% Lifesteale
+* 700-EluVaras-+10% Lifesteal
 * 725-Macey-+4 attack, +25% stun chance
 * 750-Lucky Ring-+25% evasion, +15% critical strike
 * 800-Light-Footed Boots-+1 movement speed, -25% speed reduction from terrain
