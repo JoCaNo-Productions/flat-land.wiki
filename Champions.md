@@ -60,4 +60,10 @@ Copy the text from [this template](https://github.com/JoCaNo-Productions/flat-la
 
 14. [Balough'yah](https://github.com/JoCaNo-Productions/flat-land/wiki/Balough'yah) A female centaur that can outrun anyone including herself. this description needs to change change FYI.
 
-15. [Darling](https://github.com/JoCaNo-Productions/flat-land/wiki/Darling) This teenage llama likes smoothies and texting her friends on her new LPhone, which she has a hard time keeping track of. Though normally easy-going, Darling can become quite the drama queen and has a good aim with her high-velocity spit projectile.
+* [Darling](https://github.com/JoCaNo-Productions/flat-land/wiki/Darling) This teenage llama likes smoothies and texting her friends on her new LPhone, which she has a hard time keeping track of. Though normally easy-going, Darling can become quite the drama queen and has a good aim with her high-velocity spit projectile.
+
+* [The Big Cheese](https://github.com/JoCaNo-Productions/flat-land/wiki/The-Big-Cheese)
+
+* [Veto](https://github.com/JoCaNo-Productions/flat-land/wiki/Veto)
+
+* [The Sapper](https://github.com/JoCaNo-Productions/flat-land/wiki/The-Sapper)
