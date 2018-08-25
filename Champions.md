@@ -32,33 +32,33 @@ Copy the text from [this template](https://github.com/JoCaNo-Productions/flat-la
 
 # Champion ideas
 
-1. [Mage Hunter](https://github.com/JoCaNo-Productions/flat-land/wiki/Mage-Hunter) A Hero that Punishes other Players for using there ability's great against against Heros With bad Base stats. a good amount of attack. good range. low defense. high Speed. most ability's are passive and mana management is nonexistent.
+* [Mage Hunter](https://github.com/JoCaNo-Productions/flat-land/wiki/Mage-Hunter) A Hero that Punishes other Players for using there ability's great against against Heros With bad Base stats. a good amount of attack. good range. low defense. high Speed. most ability's are passive and mana management is nonexistent.
 
-2. [Mrs. Strawwoman](https://github.com/JoCaNo-Productions/flat-land/wiki/Mrs.-Strawwoman) This pompous scarecrow likes throwing her straw around. Medium Attack, Range, and Health. Suffers a bit with Defense and Mana Regen, but her abilities are decent.
+* [Mrs. Strawwoman](https://github.com/JoCaNo-Productions/flat-land/wiki/Mrs.-Strawwoman) This pompous scarecrow likes throwing her straw around. Medium Attack, Range, and Health. Suffers a bit with Defense and Mana Regen, but her abilities are decent.
 
-3. [Angelo](https://github.com/JoCaNo-Productions/flat-land/wiki/Angelo) Angelo and his twin Giuseppe are some of the greatest fighters in the world. This Italian is the greatest bowman in the world able to to make shots other bowmen only dream of. his exploits how ever take a tremendous tole on his mental fortitude and every once in a while he may stop and recollect himself.
+* [Angelo](https://github.com/JoCaNo-Productions/flat-land/wiki/Angelo) Angelo and his twin Giuseppe are some of the greatest fighters in the world. This Italian is the greatest bowman in the world able to to make shots other bowmen only dream of. his exploits how ever take a tremendous tole on his mental fortitude and every once in a while he may stop and recollect himself.
 
-4. [Bòcadh](https://github.com/JoCaNo-Productions/flat-land/wiki/B%C3%B2cadh) A massive monster of unknown origins, Bòcadh is rarely seen, or at least, those who see him are rarely seen. He is slow but indomitable turning the strength of those who would dare to fight it against themselves. Most sightings, with living sighters, are found in the bogs of the Tuath, but there are wild accounts of a beast of slime ranging across the Five Realms.
+* [Bòcadh](https://github.com/JoCaNo-Productions/flat-land/wiki/B%C3%B2cadh) A massive monster of unknown origins, Bòcadh is rarely seen, or at least, those who see him are rarely seen. He is slow but indomitable turning the strength of those who would dare to fight it against themselves. Most sightings, with living sighters, are found in the bogs of the Tuath, but there are wild accounts of a beast of slime ranging across the Five Realms.
 
-5. [Giuseppe](https://github.com/JoCaNo-Productions/flat-land/wiki/Giuseppe) Giuseppe and his twin Angelo are some of the greatest fighters in the world. Giuseppe is the greatest fencer in the world; moving and swiping, engaging and disengaging. he shares the same problems as his twin needing to disengage (Cavazione) to gain some back some concentration (mana).
+* [Giuseppe](https://github.com/JoCaNo-Productions/flat-land/wiki/Giuseppe) Giuseppe and his twin Angelo are some of the greatest fighters in the world. Giuseppe is the greatest fencer in the world; moving and swiping, engaging and disengaging. he shares the same problems as his twin needing to disengage (Cavazione) to gain some back some concentration (mana).
 
-6. [Gryffon](https://github.com/JoCaNo-Productions/flat-land/wiki/Gryffin) A winged-one of the sons of Malidictus, Gryffon roams the mountains of Domum, hunting the masakh that killed his brothers with their cruel arrows. He wields the cursed blade, Arrivendyr, and he will use it to slay all that oppose him, draining their life from them.
+* [Gryffon](https://github.com/JoCaNo-Productions/flat-land/wiki/Gryffin) A winged-one of the sons of Malidictus, Gryffon roams the mountains of Domum, hunting the masakh that killed his brothers with their cruel arrows. He wields the cursed blade, Arrivendyr, and he will use it to slay all that oppose him, draining their life from them.
 
-7. [Roedabin](https://github.com/JoCaNo-Productions/flat-land/wiki/Roedabin) Roedabin is a dark and mysterious wizard who emerged from the dark forest of madness centuries ago. Many myths follow him, but he most well known for having little patience for the mortal peoples and having enormous eyebrows hanging longer than his beard. He has great pride in them and will destroy any being that dares to mock them.
+* [Roedabin](https://github.com/JoCaNo-Productions/flat-land/wiki/Roedabin) Roedabin is a dark and mysterious wizard who emerged from the dark forest of madness centuries ago. Many myths follow him, but he most well known for having little patience for the mortal peoples and having enormous eyebrows hanging longer than his beard. He has great pride in them and will destroy any being that dares to mock them.
 
-8. [Sheriff Bob](https://github.com/JoCaNo-Productions/flat-land/wiki/Sheriff-Bob) Sheriff Bob is in town to round up the guilty. Executing Justice where there was once Lawlessness, with his trusty double barrel shotgun.
+* [Sheriff Bob](https://github.com/JoCaNo-Productions/flat-land/wiki/Sheriff-Bob) Sheriff Bob is in town to round up the guilty. Executing Justice where there was once Lawlessness, with his trusty double barrel shotgun.
 
-9. [Shovel Face](https://github.com/JoCaNo-Productions/flat-land/wiki/Shovel-Face) A man of small stature, Shovel Face is a strange sight, wearing a pair of overalls and triangular straw hat. He seems to have an endless supply of shovels to cast at unwary "shiny men," as he calls all who are not covered in dirt.
+* [Shovel Face](https://github.com/JoCaNo-Productions/flat-land/wiki/Shovel-Face) A man of small stature, Shovel Face is a strange sight, wearing a pair of overalls and triangular straw hat. He seems to have an endless supply of shovels to cast at unwary "shiny men," as he calls all who are not covered in dirt.
 
-10. [Sear](https://github.com/JoCaNo-Productions/flat-land/wiki/Sear) A Fire Mage that Can predict the future and uses that to land his skill shot.
+* [Sear](https://github.com/JoCaNo-Productions/flat-land/wiki/Sear) A Fire Mage that Can predict the future and uses that to land his skill shot.
 
-11. [Rio](https://github.com/JoCaNo-Productions/flat-land/wiki/Rio) Gambler, thief, stylish millionaire; nobody is able to outwit Rio the grandiose smuggler.
+* [Rio](https://github.com/JoCaNo-Productions/flat-land/wiki/Rio) Gambler, thief, stylish millionaire; nobody is able to outwit Rio the grandiose smuggler.
 
-12. [Zap](https://github.com/JoCaNo-Productions/flat-land/wiki/Zap) Zap was the name of the lord of lightning ages ago. many people have miss pronounced his name and over the ages, it has morphed into Zeus. Zap, infuriated at the insulting name change, has descended from the clouds to battle the puny mortals.
+* [Zap](https://github.com/JoCaNo-Productions/flat-land/wiki/Zap) Zap was the name of the lord of lightning ages ago. many people have miss pronounced his name and over the ages, it has morphed into Zeus. Zap, infuriated at the insulting name change, has descended from the clouds to battle the puny mortals.
 
-13. [The Feadhainn Marbh](https://github.com/JoCaNo-Productions/flat-land/wiki/The-Feadhainn-Marbh) A terrifying hoard of dead souls, the Feadhainn Marbh will assault any living thing and add it to their ranks. They roam the North wearing kilts and waving clubs at all they see.
+* [The Feadhainn Marbh](https://github.com/JoCaNo-Productions/flat-land/wiki/The-Feadhainn-Marbh) A terrifying hoard of dead souls, the Feadhainn Marbh will assault any living thing and add it to their ranks. They roam the North wearing kilts and waving clubs at all they see.
 
-14. [Balough'yah](https://github.com/JoCaNo-Productions/flat-land/wiki/Balough'yah) A female centaur that can outrun anyone including herself. this description needs to change change FYI.
+* [Balough'yah](https://github.com/JoCaNo-Productions/flat-land/wiki/Balough'yah) A female centaur that can outrun anyone including herself. this description needs to change change FYI.
 
 * [Darling](https://github.com/JoCaNo-Productions/flat-land/wiki/Darling) This teenage llama likes smoothies and texting her friends on her new LPhone, which she has a hard time keeping track of. Though normally easy-going, Darling can become quite the drama queen and has a good aim with her high-velocity spit projectile.
 
