@@ -67,3 +67,5 @@ Copy the text from [this template](https://github.com/JoCaNo-Productions/flat-la
 * [Veto](https://github.com/JoCaNo-Productions/flat-land/wiki/Veto)
 
 * [The Sapper](https://github.com/JoCaNo-Productions/flat-land/wiki/The-Sapper)
+
+* [The Architect](https://github.com/JoCaNo-Productions/flat-land/wiki/The-Architect)
