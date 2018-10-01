@@ -1,0 +1,1 @@
+A 5% of all damage is True.
