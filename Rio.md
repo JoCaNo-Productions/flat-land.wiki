@@ -7,7 +7,7 @@
 * **Mana**: `50/120 + 3`
 * **Gold**: `50 + 3`
 
-Note: Rio is a carry. meaning he starts off bad but gets better as the game goes along.
+**Note:** Rio is a carry. meaning he starts off bad but gets better as the game goes along.
 to Facilitate this he gains gold at an alarming rate and also has a stat called XP.
 XP is gained whenever he uses an ability or attacks and **Slowly** increases Attack, Def, Health, and Range.
 and also Rio has a chance to double hit in a turn chance is based on XP 
