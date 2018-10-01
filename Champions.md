@@ -69,3 +69,5 @@ Copy the text from [this template](https://github.com/JoCaNo-Productions/flat-la
 * [The Sapper](https://github.com/JoCaNo-Productions/flat-land/wiki/The-Sapper)
 
 * [The Architect](https://github.com/JoCaNo-Productions/flat-land/wiki/The-Architect)
+
+* [The Flea](https://github.com/JoCaNo-Productions/flat-land/wiki/The-Flea) This Flea has no concept of personal space.
