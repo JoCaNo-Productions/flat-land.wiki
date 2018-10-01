@@ -6,6 +6,7 @@
 * **Speed**: `1..0-3.5`
 * **Mana**: `starts with 10-50/70-120 + 3-10 per turn`
 
+**Notes: **
 
 ### Abilities
 1. **A - 0m.** DESC. Regens in XX turns
