@@ -14,4 +14,4 @@
 4. **Ultimate: the show is over - 40m.** all puppets are drawn up towards the puppet master, if a player isbhit they are delt true damage.
 
 ### Description
-A french puppet m
+A french puppet maste
