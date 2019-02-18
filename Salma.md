@@ -15,6 +15,8 @@ all passives are removed for 3 turns if revealed by true vision.
 
 **Whispers from the dark - Passive** Reveals the approximate position of nearby enemies. 
 
+**A Terrible Presence - Passive** Salma Presses the line of sight of nearby enemies away from herself. 
+
 ### Abilities
 1. **Shadow Walk - 0m.** Salma blinks to the nearest place of nonvision. 
 2. **I Was Never There - 0m.** Salma turns invisible and goes into stasis for 3 turns during this time she controls a clone of herself which has all her stats and abilities. if she reactivates she becomes the clone.
