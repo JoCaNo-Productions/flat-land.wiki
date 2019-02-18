@@ -11,7 +11,7 @@ all passives are removed for 3 turns if revealed by true vision.
 
 **Cloak Of the Night - Passive** Salma has a chance of being missed by all targetable abilities and auto attacks(nonskillshotes) which is a logarithmic function of Distance.
 
-**Suffocating Darkness - Passive** While Salma cannot be seen and you have a small area of vision around yourself you are dealt 10 true damage per turn which increases the more health you are missing and decreases the greater distance to Salma or her clone.
+**Suffocating Darkness - Passive** While Salma cannot be seen and you have a small area of vision around yourself you are dealt 10 true damage per turn which increases the more health you are missing and decreases the greater distance to Salma.
 
 **Whispers from the dark - Passive** Reveals the approximate position of nearby enemies. 
 
@@ -19,7 +19,7 @@ all passives are removed for 3 turns if revealed by true vision.
 
 ### Abilities
 1. **Shadow Walk - 0m.** Salma blinks to the nearest place of nonvision. 
-2. **I Was Never There - 0m.** Salma turns invisible and goes into stasis for 3 turns during this time she controls a clone of herself which has all her stats and abilities. if she reactivates she becomes the clone.
+2. **A Terrible Presence - 0m.** Greatly increases the effect of A Terrible Presence passive
 3. **Ultimate: Pressing Darkness - 0m.** decreases the line of sight for all enimes. 
 
 ### Description
