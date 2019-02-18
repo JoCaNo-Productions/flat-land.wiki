@@ -13,7 +13,7 @@ all passives are removed for 3 turns if revealed by true vision.
 
 **Suffocating Darkness - Passive** While Salma cannot be seen and you have a small area of vision around yourself you are dealt 10 true damage per turn which increases the more health you are missing and decreases the greater distance to Salma or her clone.
 
-**Whispers from the dark - 0m.** Reveals the approximate position of nearby enemies. 
+**Whispers from the dark - Passive** Reveals the approximate position of nearby enemies. 
 
 ### Abilities
 1. **Shadow Walk - 0m.** Salma blinks to the nearest place of nonvision. 
