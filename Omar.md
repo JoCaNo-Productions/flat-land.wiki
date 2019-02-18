@@ -1,18 +1,18 @@
 # Omar
 
-* **Health**: `100-1000 + 5-12 per turn`
-* **Defense**: `0-10`
-* **Attack**: `12-30 range:1-3`
-* **Speed**: `1..0-3.5`
-* **Mana**: `starts with 10-50/70-120 + 3-10 per turn`
+* **Health**: `350 + 4 per turn`
+* **Defense**: `0`
+* **Attack**: `15 range:1`
+* **Speed**: `2`
+* **Mana**: `0/0+0`
 
 **Notes:**
 
 ### Abilities
-1. **A - 0m.** DESC. Regens in XX turns
-2. **B - 0m.** DESC.
-3. **C - 0m.** DESC.
-4. **Ultimate: D - 0m.** DESC.
+1. **Bulwark** if you have received more than 75 damage in the last two turns, a shield for 50, which slowly decays is applied.
+2. **Resistant to the core** being attacked decreases the decay rate for the shields 
+3. **Last Stand** if you fall below 100 health gain a 100 health shield which slowly decays.
+4. **Ultimate: For Glory** Removes all shields and damages everyone within 3 passes for the same amount.
 
 ### Description
-DESC.
+Basically anti-burst dude
