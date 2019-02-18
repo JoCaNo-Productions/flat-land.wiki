@@ -1,4 +1,4 @@
-# Omar
+# Ammon
 
 * **Health**: `275 + 7 per turn`
 * **Defense**: `5`
@@ -9,7 +9,7 @@
 **Bleed - Passive** All damage used after using an ability applies a nonstacking DOT, which is much stronger if you were not in sight last turn
 
 ### Abilities
-1. **Teleport - 0m.** Designate a location to blink to in 1 turn. Regens in XX turns
+1. **Teleport - 0m.** Designate a location to blink to in 1 turn.
 2. **Smoke Screen - 0m.** the enemy is unable to see you unless they stand inside your smoke screen
 3. **Still as a tree - 0m.** Become invisible and go into stasis for one turn
 4. **Ultimate: Acrobatics** Every time you use Acrobatics the mana cost doubles and your movement speed decreases and your attack range decreases by .3 for 5 turns. dash a distance of 4.
