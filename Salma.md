@@ -19,7 +19,7 @@ all passives are removed for 3 turns if revealed by true vision.
 
 ### Abilities
 1. **Shadow Walk - 0m.** Salma blinks to the nearest place of nonvision. 
-2. **A Terrible Presence - 0m.** Greatly increases the effect of A Terrible Presence passive
+2. **A Terrible Apparition  - 0m.** Greatly increases the effect of A Terrible Presence passive
 3. **Ultimate: Pressing Darkness - 0m.** decreases the line of sight for all enimes. 
 
 ### Description
