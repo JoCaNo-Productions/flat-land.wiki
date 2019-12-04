@@ -1,4 +1,4 @@
-# Dr. Griffin
+# Dr. Griffin (The physicist) 
 
 * **Health**: `400+ 8 per turn`
 * **Defense**: `4`
