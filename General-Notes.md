@@ -1,4 +1,5 @@
-20% of all damage is true, to prevent no damage situations from extreme armor.
+~~20% of all damage is true, to prevent no damage situations from extreme armor.~~
+stacking armor has diminishing returns
 
 **Added**: Vision. terrain, line of sight, and distance you can see.
 
