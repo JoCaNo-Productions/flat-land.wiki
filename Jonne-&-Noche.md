@@ -1,4 +1,4 @@
-# CHAMP_NAME
+# Jonne & Noche
 
 * **Health**: `100-1000 + 5-12 per turn`
 * **Defense**: `0-10`
