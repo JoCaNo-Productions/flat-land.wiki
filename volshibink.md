@@ -6,7 +6,7 @@
 * **Speed**: ``
 * **Mana**: ``
 
-**Runes - Passive** Vol is the keeper of three runes, each of these runes is charged when you use a specific other rune. Dam charges Speed, speed charges shield, shield charges Dam. There are only 5 charges that Vol posses. Converts Mana into Bonus shield and damage. 
+**Runes - Passive** Vol is the keeper of three runes, each of these runes is charged when you use a specific other rune. Dam charges Speed, speed charges shield, shield charges Dam. There are only 5 charges that Vol posses. Stats from items convert into other bonus stats. Converts Mana into Bonus shield, AP into bonus speed, and speed into bonus damage.
 
 ### Abilities
 1. **Runic Blast- 0m.** Deals damage to a close target, for every Dam rune charged gain bonus damage. 
